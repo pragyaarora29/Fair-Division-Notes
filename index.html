@@ -314,6 +314,25 @@ a.xref:hover{background:#fff0f4;border-bottom-color:#c8445e}
 .ia-ctrl .qrow .ask{flex:none;background:var(--a1);color:#fff;border-color:var(--a1)}
 .ia-ctrl .qrow .ask:hover:not(:disabled){background:#2f4f9a}
 .ia-ctrl .qrow .ask.ev{background:#2e8b57;border-color:#2e8b57}.ia-ctrl .qrow .ask.ev:hover:not(:disabled){background:#246f45}
+/* acknowledged people: pill buttons to their homepages */
+a.person{display:inline-flex;align-items:center;gap:4px;font-family:var(--sans);font-size:.84em;font-weight:700;color:#c8445e;background:#fff6f8;border:1px solid #f6d3dc;border-radius:999px;padding:1px 10px 1px 11px;text-decoration:none;white-space:nowrap;line-height:1.55;vertical-align:.04em;transition:background .15s,border-color .15s}
+a.person::after{content:"↗";font-size:.88em;opacity:.65}
+a.person:hover{background:#ffe9ef;border-color:#e85d75}
+/* contact card at the end */
+.contact{margin:2.4em 0 .6em;padding:20px 24px 22px;border:1px solid #f1d3db;border-radius:14px;background:linear-gradient(#fff7f9,#fffdfc)}
+.contact-t{font-family:var(--serif,inherit);font-size:1.25em;font-weight:700;color:#3a2f2b;margin-bottom:.2em}
+.contact p{margin:.3em 0 .9em}
+.contact-btns{display:flex;flex-wrap:wrap;gap:10px}
+.cbtn{font-family:var(--sans);font-size:14px;font-weight:700;text-decoration:none;color:#fff;background:#d94f6a;border:1px solid #d94f6a;border-radius:999px;padding:7px 16px;transition:background .15s}
+.cbtn:hover{background:#c13f5a}
+.cbtn.alt{color:#c8445e;background:#fff;border-color:#f0bccb}
+.cbtn.alt:hover{background:#fff0f4}
+/* slim footer on every page */
+footer.site-foot{margin-top:36px;padding-top:14px;border-top:1px dashed #e6d8d1;font-family:var(--sans);font-size:13px;color:#8d817b;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 18px}
+footer.site-foot a{color:#c8445e;text-decoration:none}
+footer.site-foot a:hover{text-decoration:underline}
+@media print{footer.site-foot{display:none}}
+.contact p a{color:#c8445e;text-decoration:none;border-bottom:1px solid #f3c2cf}.contact p a:hover{border-bottom-color:#c8445e}
 
 </style>
 </head>
@@ -966,7 +985,7 @@ An allocation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML">
 
 <section id="ack">
 <h2><span class="num">7</span>Acknowledgements</h2>
-<p>I am grateful to <strong>Rohit Vaish</strong> for his lecture series on fair division at IIT Gandhinagar, and to <strong>Siddharth Barman</strong> and <strong>Nidhi Rathi</strong> for their talks at the ACM Summer School on Game Theory. These notes are based on their lectures. Many thanks to <strong>Rohit Vaish</strong> and <strong>Neeldhara Misra</strong> for their corrections and suggestions on these notes.</p>
+<p>I am grateful to <a class="person" href="https://rohitvaish.in/" target="_blank" rel="noopener" title="Open Rohit Vaish’s homepage">Rohit Vaish</a> for his lecture series on fair division at IIT Gandhinagar, and to <a class="person" href="https://www.csa.iisc.ac.in/~barman/" target="_blank" rel="noopener" title="Open Siddharth Barman’s homepage">Siddharth Barman</a> and <a class="person" href="https://sites.google.com/view/nidhirathi/" target="_blank" rel="noopener" title="Open Nidhi Rathi’s homepage">Nidhi Rathi</a> for their talks at the ACM Summer School on Game Theory. These notes are based on their lectures. Many thanks to <a class="person" href="https://rohitvaish.in/" target="_blank" rel="noopener" title="Open Rohit Vaish’s homepage">Rohit Vaish</a> and <a class="person" href="https://people.iitgn.ac.in/~neeldhara/" target="_blank" rel="noopener" title="Open Neeldhara Misra’s homepage">Neeldhara Misra</a> for their corrections and suggestions on these notes.</p>
 </section>
 
 <section id="refs">
@@ -989,9 +1008,15 @@ An allocation <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML">
 <li><span class="rn">ACM talk 6</span> <a href="https://youtu.be/yDxOMOeVdaA?si=1mZjuhrkYrCPB1VF">Fairness Notions for Indivisible Goods</a></li>
 <li><span class="rn">ACM talk 7</span> <a href="https://youtu.be/1MPBhy6Qe_Y?si=Uubf3laLoZvwK2A5">Computing EF1 Allocations: Cycle Trading and Round Robin</a></li>
 </ul>
+<div class="contact" id="contact">
+<div class="contact-t">Questions, comments or corrections?</div>
+<p>I would be happy to hear from you. If you spot a mistake, have a question, or are using these notes in a course, please write to me at <a href="mailto:pragya.arora@iitgn.ac.in">pragya.arora@iitgn.ac.in</a>.</p>
+<div class="contact-btns"><a class="cbtn" href="mailto:pragya.arora@iitgn.ac.in?subject=Fair%20Division%20notes">✉ Email me</a><a class="cbtn alt" href="https://sites.google.com/iitgn.ac.in/pragyaarora/home" target="_blank" rel="noopener">⌂ My homepage ↗</a></div>
+</div>
 </section>
 
 
+<footer class="site-foot"><span>Fair Division · Notes by <a href="https://sites.google.com/iitgn.ac.in/pragyaarora/home" target="_blank" rel="noopener">Pragya Arora</a></span><span>Questions or corrections? <a href="mailto:pragya.arora@iitgn.ac.in">pragya.arora@iitgn.ac.in</a></span></footer>
 </main>
 
 </div>
